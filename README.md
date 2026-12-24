@@ -12,10 +12,10 @@ I build mobile apps and work on AI features, product development, user acquisiti
 
 | Product | Description | Links |
 | :--- | :--- | :--- |
-| **Tallify** | AI wellness coach and habit tracker | [App Store](https://apps.apple.com/app/id6784158282) · [Google Play](https://play.google.com/store/apps/details?id=com.tallify.heightplan) |
-| **Feynman Method** | AI study coach, quizzes and flashcards | [App Store](https://apps.apple.com/app/id6837839987) · [Google Play](https://play.google.com/store/apps/details?id=ai.feynman.mobile) |
-| **Bookspace** | Book tracker and customizable bookshelf | [App Store](https://apps.apple.com/app/id6822090684) |
-| **Luna** | Daily affirmations, journaling and AI audio | [App Store](https://apps.apple.com/app/id6825962644) |
+| **Tallify** | AI wellness coach and habit tracker | [App Store](https://apps.apple.com/us/app/tallify-height-growth/id6784158282) · [Google Play](https://play.google.com/store/apps/details?id=com.tallify.heightplan&hl=en_US&gl=US) |
+| **Feynman Method** | AI study coach, quizzes and flashcards | [App Store](https://apps.apple.com/us/app/feynman-method-ai-study-coach/id6837839987) · [Google Play](https://play.google.com/store/apps/details?id=ai.feynman.mobile&hl=en_US&gl=US) |
+| **Bookspace** | Book tracker and customizable bookshelf | [App Store](https://apps.apple.com/us/app/bookspace-book-tracker-list/id6822090684) |
+| **Luna** | Daily affirmations, journaling and AI audio | [App Store](https://apps.apple.com/us/app/luna-manifest-affirmations/id6825962644) |
 
 <sub>Rounded lifetime figures from App Store Connect and Google Play Console, December 2026.</sub>
 
