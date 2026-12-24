@@ -6,7 +6,7 @@ I build mobile apps and work on AI features, product development, user acquisiti
 
 [LinkedIn](https://www.linkedin.com/in/baran-oner) · [Email](mailto:barann0ner@gmail.com)
 
-**5,000+ total app downloads** · **180+ user ratings**
+**10K Total App Downloads** · **180+ user ratings**
 
 ## Mobile Products
 
@@ -17,7 +17,7 @@ I build mobile apps and work on AI features, product development, user acquisiti
 | **Bookspace** | Book tracker and customizable bookshelf | [App Store](https://apps.apple.com/us/app/bookspace-book-tracker-list/id6822090684) |
 | **Luna** | Daily affirmations, journaling and AI audio | [App Store](https://apps.apple.com/us/app/luna-manifest-affirmations/id6825962644) |
 
-<sub>Rounded lifetime figures from App Store Connect and Google Play Console, December 2026.</sub>
+<sub>Approximate download total; user ratings from Google Play Console, December 2026.</sub>
 
 ## Experience
 
