@@ -8,6 +8,13 @@ I build mobile apps and work on AI features, product development, user acquisiti
 
 **10K Total App Downloads** · **180+ user ratings**
 
+## Selected Work
+
+- [Mobile Product Portfolio](https://github.com/Baran0ner/mobile-product-portfolio) — live apps, screenshots and case studies
+- [AI & Automation](https://github.com/Baran0ner/ai-automation-portfolio) — AI work and public technical artifacts
+- [Accessible Banking Hackathon](https://github.com/Baran0ner/accessible-banking-hackathon) — 3rd place, Microsoft & Alternatif Bank
+- [TUSAŞ LIFT UP Research](https://github.com/Baran0ner/tusas-lift-up-research) — industry research and public recognition
+
 ## Mobile Products
 
 | Product | Description | Links |
