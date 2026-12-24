@@ -9,14 +9,15 @@ I build and grow consumer mobile apps, with hands-on experience across product d
 ## Product highlights
 
 - **6 published iOS apps** across education, wellness, lifestyle and reading.
-- **~10,000 downloads in around four months** for a mobile app developed with a teammate, supported by automated organic content distribution.
+- **1,300+ lifetime iOS app downloads** across the portfolio (App Store Connect, December 2026; in-app purchases excluded).
+- **1,200+ new Android device acquisitions in 28 days** for Tallify (Google Play Console, December 2026).
 - Experience with multilingual launches, subscription products, app store optimization, onboarding, paywalls and user acquisition.
 
 ## Published mobile products
 
 | Product | Focus | Links |
 | :--- | :--- | :--- |
-| **Tallify** | AI-powered wellness coaching, personalized routines, progress tracking and subscriptions. | [App Store](https://apps.apple.com/tr/app/tallify-height-growth/id6784158282) · [Google Play](https://play.google.com/store/apps/details?id=com.tallify.heightplan) |
+| **Tallify** | AI-powered wellness coaching, personalized routines, progress tracking and subscriptions. Available in 18 languages. | [App Store](https://apps.apple.com/tr/app/tallify-height-growth/id6784158282) · [Google Play](https://play.google.com/store/apps/details?id=com.tallify.heightplan) |
 | **Feynman Method** | AI study coach that turns notes, PDFs and photos into explanations, flashcards and quizzes. | [App Store](https://apps.apple.com/tr/app/feynman-method-ai-study-coach/id6837839987) |
 | **Bookspace** | Reading tracker and customizable bookshelf, with reading insights and support for 22 languages. | [App Store](https://apps.apple.com/app/bookspace-book-tracker-list/id6822090684) |
 | **Luna** | Vision boards, daily affirmations, journaling and personalized AI audio. | [App Store](https://apps.apple.com/tr/app/luna-manifest-affirmations/id6825962644) |
